@@ -1,0 +1,332 @@
+.tela-jogo {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.titulo-centro {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* --- TELA DE CRIAÇÃO --- */
+.painel-criacao {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.campo-nome {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.campo-nome input {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.subtitulo {
+  margin-bottom: 10px;
+}
+
+.grade-classes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.card-classe {
+  position: relative;
+  cursor: pointer;
+  text-align: center;
+  padding: 12px !important;
+  transition: transform 0.15s ease;
+}
+
+.card-classe:hover {
+  transform: translateY(-4px);
+}
+
+.retrato-selecao {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+  object-position: center top;
+  border: 3px solid #2b1d0e;
+  margin-bottom: 8px;
+  image-rendering: pixelated;
+}
+
+.lista-atributos {
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+
+.lista-atributos p {
+  margin: 2px 0;
+}
+
+.info-especial-card {
+  margin-top: 8px !important;
+  color: #ffd700;
+}
+
+.rodape-criacao {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.resumo-texto {
+  margin: 0 0 6px 0;
+  line-height: 1.4;
+}
+
+.resumo-especial {
+  margin: 0;
+  font-size: 12px;
+  color: #ffd700;
+  line-height: 1.4;
+}
+
+/* --- TELA DE DERROTA --- */
+.tela-derrota {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.caixa-derrota {
+  position: relative;
+  width: 650px;
+  max-width: 95%;
+  text-align: center;
+  padding: 25px !important;
+}
+
+.titulo-derrota {
+  color: #ff4444;
+  text-shadow: 2px 2px 0 #000;
+  margin-bottom: 10px;
+}
+
+.retrato-derrota {
+  width: 220px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center top;
+  border: 4px solid #8b0000;
+  filter: grayscale(85%);
+  margin: 15px auto;
+  image-rendering: pixelated;
+}
+
+.motivo-derrota {
+  color: #ff9999;
+  margin-bottom: 20px;
+}
+
+.resumo-derrota {
+  position: relative;
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.resumo-derrota p {
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+.botoes-derrota {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* --- TELA DE BATALHA --- */
+.arena-principal {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cabecalho-arena {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.titulo-arena {
+  margin: 0 0 6px 0;
+}
+
+.placar-progresso {
+  margin: 0;
+  font-size: 13px;
+  color: #f5e6c8;
+}
+
+.alerta-boss {
+  color: #ff4d4d;
+  font-weight: bold;
+}
+
+.botao-pequeno {
+  transform: scale(0.8);
+  flex-shrink: 0;
+}
+
+.area-combatentes {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.painel-personagem {
+  position: relative;
+  flex: 1;
+}
+
+.cabecalho-combatente {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.retrato-batalha {
+  width: 150px;
+  height: 110px;
+  object-fit: cover;
+  object-position: center top;
+  border: 3px solid #d4af37;
+  flex-shrink: 0;
+  image-rendering: pixelated;
+}
+
+.borda-boss {
+  border-color: #ff3333;
+  box-shadow: 0 0 12px rgba(255, 51, 51, 0.7);
+}
+
+.info-combatente h2 {
+  margin: 0 0 4px 0;
+}
+
+.texto-boss {
+  color: #ff6666;
+}
+
+.badge-classe {
+  display: inline-block;
+  font-size: 12px;
+  color: #ffd700;
+  margin-bottom: 6px;
+}
+
+.badge-inimigo {
+  display: inline-block;
+  font-size: 12px;
+  color: #ff9999;
+  margin-bottom: 6px;
+}
+
+.descricao-atributos {
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 0;
+  color: #e0e0e0;
+}
+
+.status-efeitos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.tag-efeito {
+  font-size: 11px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.tag-efeito.stun {
+  background-color: #b45309;
+  border: 1px solid #fbbf24;
+}
+
+.tag-efeito.sangramento {
+  background-color: #991b1b;
+  border: 1px solid #f87171;
+}
+
+.tag-efeito.choque {
+  background-color: #1d4ed8;
+  border: 1px solid #60a5fa;
+}
+
+.rotulo-barra {
+  margin-bottom: 4px;
+}
+
+.espaco-topo {
+  margin-top: 12px;
+}
+
+.caixa-log {
+  position: relative;
+  margin-bottom: 15px;
+  min-height: 70px;
+}
+
+.texto-log {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.area-botoes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .grade-classes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .area-combatentes, .rodape-criacao, .cabecalho-arena, .botoes-derrota {
+    flex-direction: column;
+  }
+}
